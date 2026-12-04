@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="AI Floating Solver"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edtApiKey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Tempel Gemini API Key di sini"
+        android:inputType="textPassword" />
+
+    <Button
+        android:id="@+id/btnStartFloating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Simpan &amp; Aktifkan Melayang" />
+</LinearLayout>
