@@ -22,6 +22,12 @@ jobs:
         with:
           gradle-version: '8.4'
 
+      - name: Fix XML Namespace
+        run: |
+          URL=$(printf 'http://schemas\x2eandroid\x2ecom/apk/res/android')
+          sed -i 's/manivest/manifest/g' app/src/main/AndroidManifest.xml
+          find app/src/main -name "*.xml" -exec sed -i "s|xmlns:android=\"[^\"]*\"|xmlns:android=\"$URL\"|g" {} +
+
       - name: Build Debug APK
         run: gradle assembleDebug
 
